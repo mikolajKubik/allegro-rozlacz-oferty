@@ -1,0 +1,18 @@
+{
+  "name": "Restore allegro ROZŁĄCZ V2",
+  "description": "try to take over Allegro.pl",
+  "version": "1.0",
+  "manifest_version": 3,
+  "minimum_chrome_version": "138",
+  "permissions": [
+    "userScripts"
+  ],
+  "host_permissions": [
+    "https://allegro.pl/*",
+    "https://geo.captcha-delivery.com/*",
+    "https://allegrolokalnie.pl/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
